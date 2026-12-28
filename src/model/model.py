@@ -103,7 +103,7 @@ class ModelTransrib:
                 print(f"Пам'ять очищено від моделі {current_in_memory}")
         print(f"Початок завантаження моделі {self._model_size}")
 
-        self._loaded_instance = whisper.load_model(self._model_size, device=self._device)
+        self._loaded_instance = whisper.load_model(self._model_size, device="cpu")
 
     def preprocess_content(self, input_path):
         print("Покращення якості звуку")
